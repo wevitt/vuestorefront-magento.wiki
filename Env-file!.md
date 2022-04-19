@@ -1,0 +1,9 @@
+STORE_ENV=dev
+STORE_URL=http://localhost:4045
+NUXT_APP_ENV=development
+NUXT_APP_PORT=4045
+MAGENTO_GRAPHQL=https://magento2-instance.vuestorefront.io:8443/graphql
+MAGENTO_EXTERNAL_CHECKOUT=false
+MAGENTO_BASE_URL=https://magento2-instance.vuestorefront.io/
+REDIS__ENABLED=false
+RECAPTCHA_ENABLED=false
